@@ -2,13 +2,13 @@
 
 ## Operations
 - 00 → Addition
-- 01 → Subtraction
+- 01 → XOR
 - 10 → AND
 - 11 → OR
 
 ## Files
-- alu.sv
-- testbench.sv
+- design.v
+- testbench.v
 
 ## Tools Used
 - Icarus Verilog
